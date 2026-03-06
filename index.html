@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Long with Jerry 💕 恋爱手账</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>💕 Long with Jerry</h1>
+            <p class="subtitle">记录我们的甜蜜时光</p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-card">
+                <h2>✨ 写下今天的心情</h2>
+                
+                <div class="mood-selector">
+                    <span class="mood-label">今天的心情：</span>
+                    <div class="emoji-list">
+                        <span class="emoji" data-mood="happy">😊</span>
+                        <span class="emoji" data-mood="love">🥰</span>
+                        <span class="emoji" data-mood="excited">🤩</span>
+                        <span class="emoji" data-mood="peace">😌</span>
+                        <span class="emoji" data-mood="miss">🥺</span>
+                        <span class="emoji" data-mood="cry">😭</span>
+                        <span class="emoji" data-mood="angry">😤</span>
+                        <span class="emoji" data-mood="kiss">😘</span>
+                    </div>
+                </div>
+
+                <textarea id="diary-text" placeholder="写下你想记录的美好瞬间..."></textarea>
+
+                <div class="image-upload">
+                    <label for="image-input" class="upload-btn">
+                        📷 添加图片
+                    </label>
+                    <input type="file" id="image-input" accept="image/*" multiple>
+                    <div class="image-preview" id="image-preview"></div>
+                </div>
+
+                <button id="save-btn" class="save-btn">💾 记录</button>
+            </div>
+        </section>
+
+        <section class="timeline-section">
+            <h2>📖 我们的回忆</h2>
+            <div id="timeline" class="timeline">
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
